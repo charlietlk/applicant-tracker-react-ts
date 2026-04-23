@@ -1,0 +1,47 @@
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #1e293b;
+  color: #e2e8f0;
+  margin-bottom: 12px;
+  outline: none;
+}
+
+.submit-button {
+  margin-top: 20px;
+  margin-bottom: 8%;
+  padding: 10px 25px;
+  background: #3961a1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit-button:disabled {
+  background: #1e293b;
+  color: #94a3b8;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.submit-button:hover {
+  background: #15367c;
+}
+
+.submit-button:disabled:hover {
+  background: #1e293b;
+}
+
+.error-text {
+  color: red;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.input-error {
+  border: 1px solid red;
+}

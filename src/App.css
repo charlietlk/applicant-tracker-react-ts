@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #e2e8f0;
+}
+
+.wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+  padding-top: 60px;
+  padding-left: 30px;
+  padding-right: 30px;
+  min-height: 100vh;
+  background: #0f172a;
+}
+
+.app {
+  max-width: 700px;
+  padding: 30px;
+  min-height: 100vh;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #3961a1;
+  color: white;
+  cursor: pointer;
+}
+
+.status-button:hover,
+.edit-button:hover,
+.delete-button:hover,
+.submit-button:hover {
+  background: #15367c;
+}
+
+.status-button:active,
+.edit-button:active,
+.delete-button:active,
+.submit-button:active {
+  transform: scale(0.98);
+}
+
+.error-text {
+  color: red;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.input-error {
+  border: 1px solid red;
+}
